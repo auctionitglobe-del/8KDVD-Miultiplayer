@@ -1,0 +1,40 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "hddvd_audio",
+      "forced": false,
+      "langcode": "en",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "display_title": "Scrooge",
+  "durations": {
+    "HVDVD_TS/HV001T01.EVO": 4655.757666666666,
+    "HVDVD_TS/HV001T02.EVO": 3498.6016666666665,
+    "HVDVD_TS/HV001T03.EVO": 2333.4376666666662,
+    "HVDVD_TS/HV001T04.EVO": 1122.7281666666663,
+    "HVDVD_TS/HV001T05.EVO": 32.639166666666824,
+    "HVDVD_TS/HV002T01.EVO": 42.31766666666667,
+    "HVDVD_TS/HV003T01.EVO": 66.31766666666667,
+    "HVDVD_TS/HV004T01.EVO": 7.501666666666667,
+    "HVDVD_TS/HV005T01.EVO": 44.9449
+  },
+  "feature_duration": 4655.757666666666,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/124970/scrooge",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "dvd_subtitle",
+      "forced": false,
+      "langcode": "",
+      "stream_number": 7,
+      "track": 1
+    }
+  ],
+  "title": "SCROOGE_HDDVD",
+  "updated": "2026-12-10T18:07:39+00:00",
+  "year": 1935
+}

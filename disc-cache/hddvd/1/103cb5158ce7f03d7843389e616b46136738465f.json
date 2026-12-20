@@ -1,0 +1,108 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "MLP",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 427.6166666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 737.2833333333333,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 2117.75,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2623.5666666666666,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 3143.233333333333,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 3612.766666666667,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 4611.85,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 5246.133333333333,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 5606.216666666666,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 6261.466666666666,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 7061.383333333333,
+      "title": "Chapter 12"
+    }
+  ],
+  "display_title": "Battlestar gALACTICA Season 1 Disc 5",
+  "durations": {
+    "HVDVD_TS/DLS_10.EVO": 49.119844444444446,
+    "HVDVD_TS/DLS_8.EVO": 68.04976666666667,
+    "HVDVD_TS/DLS_9.EVO": 199.8588,
+    "HVDVD_TS/EP10_HAND.EVO": 2624.7465555555555,
+    "HVDVD_TS/EP8_FLESH.EVO": 2626.207288888889,
+    "HVDVD_TS/EP9_TIGH.EVO": 2625.1957222222222
+  },
+  "feature_duration": 2626.207288888889,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/948962/battlestar-galactica",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "BATTLESTAR_SEASON_1_DISC_5",
+  "updated": "2026-12-09T23:48:57+00:00",
+  "year": 2004
+}

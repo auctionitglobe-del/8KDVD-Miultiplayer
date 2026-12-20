@@ -1,0 +1,163 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 117.0,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 498.1666666666667,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 864.7,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 1268.1666666666667,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1749.6333333333334,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 2146.1666666666665,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 2344.0333333333333,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 2619.366666666667,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 2873.6,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 3467.633333333333,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 3943.4666666666667,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 4244.616666666667,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 4538.0,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 6097.966666666666,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 6873.766666666666,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 7059.833333333333,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 7168.866666666667,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 7611.7,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 7782.416666666667,
+      "title": "Chapter 20"
+    },
+    {
+      "seconds": 8195.5,
+      "title": "Chapter 21"
+    },
+    {
+      "seconds": 8319.866666666667,
+      "title": "Chapter 22"
+    },
+    {
+      "seconds": 8753.633333333333,
+      "title": "Chapter 23"
+    },
+    {
+      "seconds": 9005.466666666667,
+      "title": "Chapter 24"
+    },
+    {
+      "seconds": 9216.633333333333,
+      "title": "Chapter 25"
+    },
+    {
+      "seconds": 9434.366666666667,
+      "title": "Chapter 26"
+    },
+    {
+      "seconds": 10460.466666666667,
+      "title": "Chapter 27"
+    },
+    {
+      "seconds": 11912.7,
+      "title": "Chapter 28"
+    },
+    {
+      "seconds": 12887.866666666667,
+      "title": "Chapter 29"
+    },
+    {
+      "seconds": 13442.8,
+      "title": "Chapter 30"
+    }
+  ],
+  "display_title": "Frighteners",
+  "durations": {
+    "HVDVD_TS/INTRO_BONUS.EVO": 13549.118344444445,
+    "HVDVD_TS/INTRO_DC.EVO": 7517.086177777777,
+    "HVDVD_TS/TRAILER.EVO": 129.2852
+  },
+  "feature_duration": 3294.917288888889,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/6601/the-frighteners",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "FRIGHTENERS",
+  "updated": "2026-12-11T13:24:15+00:00",
+  "year": 1996
+}

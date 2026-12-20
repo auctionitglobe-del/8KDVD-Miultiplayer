@@ -1,0 +1,293 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "ja:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 6,
+      "track": 6
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 211.86666666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 379.45,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 654.5833333333334,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 976.25,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1250.0333333333333,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 1484.5333333333333,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 1720.9166666666667,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 1887.75,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 2187.25,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 2533.7,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 2859.4166666666665,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 3172.75,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 3397.4166666666665,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 3576.8333333333335,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 3895.116666666667,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 4167.783333333334,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 4454.666666666667,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 4772.833333333333,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 4956.0,
+      "title": "Chapter 20"
+    }
+  ],
+  "display_title": "Mr Beans Holiday",
+  "durations": {
+    "HVDVD_TS/CANNES.EVO": 348.96393333333333,
+    "HVDVD_TS/DELETED1.EVO": 69.2251888888889,
+    "HVDVD_TS/DELETED10.EVO": 78.00228888888888,
+    "HVDVD_TS/DELETED11.EVO": 46.20556666666667,
+    "HVDVD_TS/DELETED12.EVO": 104.83245555555555,
+    "HVDVD_TS/DELETED13.EVO": 68.03351111111111,
+    "HVDVD_TS/DELETED14.EVO": 30.02321111111111,
+    "HVDVD_TS/DELETED15.EVO": 114.04902222222222,
+    "HVDVD_TS/DELETED2.EVO": 26.810111111111112,
+    "HVDVD_TS/DELETED3.EVO": 111.70313333333333,
+    "HVDVD_TS/DELETED4.EVO": 33.9176,
+    "HVDVD_TS/DELETED5.EVO": 152.34411111111112,
+    "HVDVD_TS/DELETED6.EVO": 71.966,
+    "HVDVD_TS/DELETED7.EVO": 218.18223333333333,
+    "HVDVD_TS/DELETED8.EVO": 76.84287777777777,
+    "HVDVD_TS/DELETED9.EVO": 112.45646666666667,
+    "HVDVD_TS/FEATURE_1.EVO": 5374.8118888888885,
+    "HVDVD_TS/FRENCH.EVO": 684.8089333333334,
+    "HVDVD_TS/HUMAN.EVO": 372.7769333333333
+  },
+  "feature_duration": 5374.8118888888885,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/14631/mr-beans-holiday",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ja:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "pt:01",
+      "stream_number": 7,
+      "track": 7
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:01",
+      "stream_number": 8,
+      "track": 8
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ko:01",
+      "stream_number": 9,
+      "track": 9
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "sv:01",
+      "stream_number": 10,
+      "track": 10
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "da:01",
+      "stream_number": 11,
+      "track": 11
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fi:01",
+      "stream_number": 12,
+      "track": 12
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "no:01",
+      "stream_number": 13,
+      "track": 13
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ja:03",
+      "stream_number": 14,
+      "track": 14
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 15,
+      "track": 15
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:03",
+      "stream_number": 16,
+      "track": 16
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:03",
+      "stream_number": 17,
+      "track": 17
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:03",
+      "stream_number": 18,
+      "track": 18
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:03",
+      "stream_number": 19,
+      "track": 19
+    }
+  ],
+  "title": "MR_BEANS_HOLIDAY",
+  "updated": "2026-12-10T19:56:18+00:00",
+  "year": 2007
+}

@@ -1,0 +1,101 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DTS-HD",
+      "forced": false,
+      "langcode": "",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 345.7,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 637.0833333333334,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 949.1666666666666,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 1186.0833333333333,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1615.4166666666667,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 1877.6666666666667,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 2597.8333333333335,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 3286.6666666666665,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 3505.8333333333335,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 3838.7833333333333,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 4307.916666666667,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 4548.7,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 4965.533333333334,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 5489.5,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 5825.7,
+      "title": "Chapter 16"
+    }
+  ],
+  "display_title": "in the Shadow of the moon",
+  "durations": {
+    "HVDVD_TS/BEHINDTHESHADOW.EVO": 3451.4416555555554,
+    "HVDVD_TS/FEATURE_1.EVO": 5980.343855555556,
+    "HVDVD_TS/SCORINGAPOLLO.EVO": 640.6087777777777,
+    "HVDVD_TS/TRL.EVO": 139.1531
+  },
+  "feature_duration": 5980.343855555556,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/214197/in-the-shadow-of-the-moon",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "title": "SHADOWOFTHEMOON",
+  "updated": "2026-12-10T15:55:05+00:00",
+  "year": 2006
+}

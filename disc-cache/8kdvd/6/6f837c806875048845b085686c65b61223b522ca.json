@@ -1,0 +1,23 @@
+{
+  "chapters": [
+    {
+      "seconds": 300.0,
+      "title": "Chapter 1"
+    }
+  ],
+  "display_title": "Certificate Elephants Dream",
+  "durations": {
+    "8KDVD_TS/STREAM/PAYLOAD_01.3D4": 653.84,
+    "8KDVD_TS/STREAM/PAYLOAD_01.EVO4": 653.802,
+    "8KDVD_TS/STREAM/PAYLOAD_01.EVO8": 653.802,
+    "8KDVD_TS/STREAM/PAYLOAD_01.EVOH": 653.802
+  },
+  "feature_duration": 653.802,
+  "format": "8kdvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/374723/elephants-dream",
+  "submitted": false,
+  "title": "Certificate - Elephants Dream",
+  "updated": "2026-12-09T19:15:31+00:00",
+  "year": null
+}

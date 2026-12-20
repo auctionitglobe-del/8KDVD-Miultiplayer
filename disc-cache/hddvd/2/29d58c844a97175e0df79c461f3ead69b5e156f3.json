@@ -1,0 +1,111 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 311.6666666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1282.0333333333333,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 2210.25,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2591.3333333333335,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 2957.0,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 4042.0333333333333,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 4877.45,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 5184.0,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 5679.0,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 6473.666666666667,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 7296.333333333333,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 7787.9,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 8144.016666666666,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 9019.15,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 9786.566666666668,
+      "title": "Chapter 16"
+    }
+  ],
+  "display_title": "Heroes Season 1 Disc 6",
+  "durations": {
+    "HVDVD_TS/DLS1LIND.EVO": 124.8468888888889,
+    "HVDVD_TS/DLS2FRIENDS.EVO": 42.08535555555556,
+    "HVDVD_TS/DLS3MARTY.EVO": 53.3177,
+    "HVDVD_TS/E19.EVO": 2593.980433333333,
+    "HVDVD_TS/E20.EVO": 2595.2924333333335,
+    "HVDVD_TS/E21.EVO": 2606.554577777778,
+    "HVDVD_TS/E22.EVO": 2606.4906444444446
+  },
+  "feature_duration": 2606.554577777778,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": null,
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "HEROESS1D6",
+  "updated": "2026-12-10T15:17:34+00:00",
+  "year": null
+}

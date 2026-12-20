@@ -1,0 +1,152 @@
+8KDVD UNIVERSAL PLAYER
+END-USER LICENCE AGREEMENT
+
+Version 1.1.0 - 20 December 2026
+
+Copyright (c) 2026 Snipe Group Limited. All rights reserved.
+
+IMPORTANT: By installing, copying, or using this software you agree to be
+bound by the terms of this Agreement. If you do not agree, do not install
+or use the software.
+
+
+1. DEFINITIONS
+
+   "Software" means the 8KDVD Universal Player application, including its
+   executable binaries, installer packages, documentation, and bundled
+   artwork, in any edition or architecture.
+
+   "Snipe" means Snipe Group Limited (71-75 Shelton Street, Covent Garden,
+   London, WC2H 9JQ, United Kingdom - Company Number 17158391), including
+   its projects and brands HD DVD-Revived, 8KFLIKz, and SnipeOS.
+
+   "SnipeOS" means the SnipeOS operating system published by Snipe Group
+   Limited.
+
+
+2. OWNERSHIP
+
+   The Software is proprietary freeware owned by Snipe. It is licensed,
+   not sold. Snipe retains all right, title, and interest in and to the
+   Software, including all copyright, trademarks, and other intellectual
+   property rights, except as expressly granted in this Agreement and
+   except for third-party components governed by their own licences
+   (Section 7).
+
+
+3. LICENCE GRANT
+
+   Snipe grants you a non-exclusive, non-transferable, royalty-free
+   licence to install and use the Software, free of charge, on any number
+   of devices that you own or control, for personal or commercial use.
+
+
+4. SNIPEOS EMBEDDING
+
+   Snipe grants SnipeOS the non-exclusive, perpetual, irrevocable right to
+   embed, pre-install, bundle, and redistribute the Software as a
+   component of the SnipeOS operating system, in both 32-bit and 64-bit
+   editions, including redistribution within SnipeOS disk images,
+   installers, and package repositories.
+
+
+5. DISTRIBUTION
+
+   a. Snipe, and its projects HD DVD-Revived, 8KFLIKz, and SnipeOS, may
+      distribute the Software through any channel.
+
+   b. No other person or entity may redistribute, mirror, repackage,
+      upload to public download sites or package repositories, sell,
+      rent, lease, or sublicense the Software or any portion of it
+      without the prior written consent of Snipe.
+
+   c. Redistribution of the unmodified Software by optical-drive,
+      disc-burning, or media-authoring vendors for the sole purpose of
+      enabling playback of their own media requires the prior written
+      consent of Snipe.
+
+
+6. RESTRICTIONS
+
+   You may not:
+
+   a. modify, adapt, translate, or create derivative works of the
+      Software;
+
+   b. reverse engineer, decompile, or disassemble the Software, except
+      and only to the extent that applicable law expressly permits such
+      activity notwithstanding this limitation;
+
+   c. remove, alter, or obscure any copyright, trademark, or licence
+      notice contained in the Software;
+
+   d. use the names "8KDVD", "HD DVD-Revived", "8KFLIKz", "SnipeOS", or
+      the associated logos to endorse, promote, or rebrand a modified or
+      third-party product (see TRADEMARKS.md);
+
+   e. use the Software to produce or distribute a competing disc-player
+      product that presents itself as an official build.
+
+
+7. THIRD-PARTY COMPONENTS
+
+   The Software bundles or dynamically loads third-party components -
+   including VLC media player / libVLC, libaacs, libbdplus, and the
+   open-source libraries listed in THIRD-PARTY-NOTICES.txt - which remain
+   under their own licences (including the GNU GPL and LGPL for the
+   VideoLAN components). Nothing in this Agreement limits or removes any
+   right granted to you by those licences, and nothing in those licences
+   extends to the proprietary portions of the Software. Source
+   availability for copyleft components is given in
+   THIRD-PARTY-NOTICES.txt.
+
+
+8. DECRYPTION KEYS AND MEDIA
+
+   The Software does not bundle content-decryption keys or disc key
+   databases. Obtaining and using such keys or databases, and playing
+   encrypted media, is your responsibility under the laws of your
+   jurisdiction.
+
+
+9. TRADEMARKS
+
+   "8KDVD", "HD DVD-Revived", "8KFLIKz", "SnipeOS", and the associated
+   logos and disc-format branding are trademarks of Snipe Group Limited.
+   This Agreement grants no licence to those marks. See TRADEMARKS.md.
+
+
+10. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NON-INFRINGEMENT. THE ENTIRE RISK ARISING OUT OF USE OR PERFORMANCE
+   OF THE SOFTWARE REMAINS WITH YOU.
+
+
+11. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL
+   SNIPE OR ITS SUPPLIERS BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+   SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS,
+   DATA, OR GOODWILL, ARISING OUT OF OR IN CONNECTION WITH THIS
+   AGREEMENT OR THE USE OF THE SOFTWARE, HOWEVER CAUSED. SNIPE'S TOTAL
+   AGGREGATE LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE
+   SOFTWARE, WHICH IS ZERO.
+
+
+12. TERMINATION
+
+   This Agreement terminates automatically if you breach its terms. On
+   termination you must cease use of the Software. Sections 2, 7, 9, 10,
+   11, and 13 survive termination.
+
+
+13. GOVERNING LAW
+
+   This Agreement is governed by the laws of England and Wales, and the
+   courts of England and Wales have exclusive jurisdiction.
+
+
+Contact: software@snipesearch.co.uk - https://hddvd-revived.com

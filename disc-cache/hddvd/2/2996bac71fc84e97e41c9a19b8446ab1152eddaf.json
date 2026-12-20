@@ -1,0 +1,115 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 402.25,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1327.45,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 2074.3333333333335,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2602.866666666667,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 3005.3166666666666,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 4064.15,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 4945.816666666667,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 5208.35,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 5590.433333333333,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 6575.183333333333,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 7286.016666666666,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 7813.3,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 8188.75,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 9038.966666666667,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 9994.133333333333,
+      "title": "Chapter 16"
+    }
+  ],
+  "display_title": "Heroes Season 1 Disc 4",
+  "durations": {
+    "HVDVD_TS/11FALLOUT.EVO": 2605.4975,
+    "HVDVD_TS/12GODSEND.EVO": 2608.123888888889,
+    "HVDVD_TS/13THEFIX.EVO": 2607.579888888889,
+    "HVDVD_TS/14DISTRACTIONS.EVO": 2593.625788888889,
+    "HVDVD_TS/DLS1_MOHINDER.EVO": 433.5111444444444,
+    "HVDVD_TS/DLS2_MEDIA.EVO": 113.94185555555555,
+    "HVDVD_TS/DLS3_AWAKE.EVO": 88.84488888888889,
+    "HVDVD_TS/DLS4_PLUMBER.EVO": 79.5514,
+    "HVDVD_TS/DLS5_SHOCK.EVO": 134.67612222222223,
+    "HVDVD_TS/DLS6_BUSINESS.EVO": 37.686033333333334,
+    "HVDVD_TS/DLS7_HOMECOMING.EVO": 78.31975555555556
+  },
+  "feature_duration": 2608.123888888889,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": null,
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "HEROESS1D4",
+  "updated": "2026-12-10T14:41:33+00:00",
+  "year": 2006
+}

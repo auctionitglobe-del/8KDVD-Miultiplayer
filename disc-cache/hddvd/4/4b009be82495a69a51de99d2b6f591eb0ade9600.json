@@ -1,0 +1,62 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 377.6166666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1269.2833333333333,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 2111.1666666666665,
+      "title": "Chapter 4"
+    }
+  ],
+  "display_title": "Heroes Season 1 Disc 7",
+  "durations": {
+    "HVDVD_TS/E23.EVO": 2696.731888888889,
+    "HVDVD_TS/MAKING.EVO": 599.5995222222223,
+    "HVDVD_TS/SOUND.EVO": 537.6861777777777,
+    "HVDVD_TS/STUNTS.EVO": 622.0660222222223,
+    "HVDVD_TS/TIMSALE.EVO": 685.9830666666667,
+    "HVDVD_TS/VFX.EVO": 524.7043
+  },
+  "feature_duration": 2696.731888888889,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": null,
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "HEROESS1D7",
+  "updated": "2026-12-10T15:23:32+00:00",
+  "year": 2006
+}

@@ -1,0 +1,388 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "it:00",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "es:00",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 519.4166666666666,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 662.4166666666666,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1003.25,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 1293.4166666666667,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1527.25,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 1770.4166666666667,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 1969.0833333333333,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 2192.9166666666665,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 2278.4166666666665,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 2403.0833333333335,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 2528.4166666666665,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 2687.4166666666665,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 2868.4166666666665,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 3229.5833333333335,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 3434.9166666666665,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 3531.4166666666665,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 3681.9166666666665,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 3805.4166666666665,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 3993.9166666666665,
+      "title": "Chapter 20"
+    },
+    {
+      "seconds": 4207.416666666667,
+      "title": "Chapter 21"
+    },
+    {
+      "seconds": 4551.083333333333,
+      "title": "Chapter 22"
+    },
+    {
+      "seconds": 4708.083333333333,
+      "title": "Chapter 23"
+    },
+    {
+      "seconds": 4865.25,
+      "title": "Chapter 24"
+    },
+    {
+      "seconds": 5022.75,
+      "title": "Chapter 25"
+    },
+    {
+      "seconds": 5114.083333333333,
+      "title": "Chapter 26"
+    },
+    {
+      "seconds": 5197.083333333333,
+      "title": "Chapter 27"
+    },
+    {
+      "seconds": 5344.083333333333,
+      "title": "Chapter 28"
+    },
+    {
+      "seconds": 5492.083333333333,
+      "title": "Chapter 29"
+    },
+    {
+      "seconds": 5558.583333333333,
+      "title": "Chapter 30"
+    },
+    {
+      "seconds": 5703.75,
+      "title": "Chapter 31"
+    },
+    {
+      "seconds": 5963.583333333333,
+      "title": "Chapter 32"
+    },
+    {
+      "seconds": 6099.416666666667,
+      "title": "Chapter 33"
+    },
+    {
+      "seconds": 6271.916666666667,
+      "title": "Chapter 34"
+    },
+    {
+      "seconds": 6392.25,
+      "title": "Chapter 35"
+    },
+    {
+      "seconds": 6558.75,
+      "title": "Chapter 36"
+    },
+    {
+      "seconds": 6656.25,
+      "title": "Chapter 37"
+    },
+    {
+      "seconds": 6766.916666666667,
+      "title": "Chapter 38"
+    },
+    {
+      "seconds": 6869.416666666667,
+      "title": "Chapter 39"
+    },
+    {
+      "seconds": 6991.25,
+      "title": "Chapter 40"
+    },
+    {
+      "seconds": 7144.916666666667,
+      "title": "Chapter 41"
+    },
+    {
+      "seconds": 7279.083333333333,
+      "title": "Chapter 42"
+    },
+    {
+      "seconds": 7450.75,
+      "title": "Chapter 43"
+    },
+    {
+      "seconds": 7529.916666666667,
+      "title": "Chapter 44"
+    }
+  ],
+  "display_title": "12 Monkeys",
+  "durations": {
+    "HVDVD_TS/12MONKEYSTRAILERN4FE_HD.EVO": 144.52954444444444,
+    "HVDVD_TS/12_monkeys_archives.EVO": 2372.319211111111,
+    "HVDVD_TS/MAKINGOF12MONKEYSN6LE_HD.EVO": 5253.121222222222,
+    "HVDVD_TS/feature_01.EVO": 7780.052511111109
+  },
+  "feature_duration": 25805.626188888888,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/17466/twelve-monkeys",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:00",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:00",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:00",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ko:00",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "sv:00",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "da:00",
+      "stream_number": 7,
+      "track": 7
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fi:00",
+      "stream_number": 8,
+      "track": 8
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "no:00",
+      "stream_number": 9,
+      "track": 9
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "pt:00",
+      "stream_number": 10,
+      "track": 10
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "zh:00",
+      "stream_number": 11,
+      "track": 11
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 12,
+      "track": 12
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:00",
+      "stream_number": 13,
+      "track": 13
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:00",
+      "stream_number": 14,
+      "track": 14
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:00",
+      "stream_number": 15,
+      "track": 15
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ko:00",
+      "stream_number": 16,
+      "track": 16
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "sv:00",
+      "stream_number": 17,
+      "track": 17
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "da:00",
+      "stream_number": 18,
+      "track": 18
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fi:00",
+      "stream_number": 19,
+      "track": 19
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "no:00",
+      "stream_number": 20,
+      "track": 20
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "pt:00",
+      "stream_number": 21,
+      "track": 21
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:00",
+      "stream_number": 22,
+      "track": 22
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:00",
+      "stream_number": 23,
+      "track": 23
+    }
+  ],
+  "title": "12_MONKEYS_HDDVD",
+  "updated": "2026-12-10T11:58:46+00:00",
+  "year": 1995
+}

@@ -1,0 +1,213 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 288.8666666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 423.53333333333336,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 691.95,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 927.5333333333333,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1092.5833333333333,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 1372.2833333333333,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 1530.0833333333333,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 1746.7833333333333,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 2012.5333333333333,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 2251.5333333333333,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 2386.5,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 2612.866666666667,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 2781.6666666666665,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 3011.75,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 3357.2,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 3641.9166666666665,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 4005.4166666666665,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 4383.366666666667,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 4630.616666666667,
+      "title": "Chapter 20"
+    },
+    {
+      "seconds": 5092.116666666667,
+      "title": "Chapter 21"
+    },
+    {
+      "seconds": 5184.833333333333,
+      "title": "Chapter 22"
+    }
+  ],
+  "display_title": "Nacholibre",
+  "durations": {
+    "HVDVD_TS/DEL_EAGLE.EVO": 583.1645333333332,
+    "HVDVD_TS/DEL_JUMPED.EVO": 56.198366666666665,
+    "HVDVD_TS/DEL_POEM.EVO": 42.33144444444444,
+    "HVDVD_TS/DETRAS.EVO": 5174.438333333334,
+    "HVDVD_TS/EASTER_HANGIN.EVO": 65.70587777777777,
+    "HVDVD_TS/EASTER_SHARK.EVO": 37.099944444444446,
+    "HVDVD_TS/EASTER_UNCLE.EVO": 52.44784444444444,
+    "HVDVD_TS/EXTERIOR.EVO": 898.1370888888889,
+    "HVDVD_TS/FEATURE_1.EVO": 5528.571888888889,
+    "HVDVD_TS/HECHO.EVO": 147.2118111111111,
+    "HVDVD_TS/INTERIOR.EVO": 914.9876,
+    "HVDVD_TS/LUCHA.EVO": 193.7540111111111,
+    "HVDVD_TS/LUCHADORES.EVO": 265.3846888888889,
+    "HVDVD_TS/NACHO.EVO": 205.35647777777777,
+    "HVDVD_TS/ONSET.EVO": 275.3562444444444,
+    "HVDVD_TS/SING_ENCARNA.EVO": 151.57205555555555,
+    "HVDVD_TS/SING_RAMSES.EVO": 377.6098222222222,
+    "HVDVD_TS/SIZZLE.EVO": 80.31515555555555,
+    "HVDVD_TS/TRAILER.EVO": 136.51801111111112,
+    "HVDVD_TS/TV_FIGHTS.EVO": 30.961455555555556,
+    "HVDVD_TS/TV_FIGURES.EVO": 31.085533333333334,
+    "HVDVD_TS/TV_HISTORY.EVO": 93.09851111111111
+  },
+  "feature_duration": 5528.571888888889,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/9043/nacho-libre",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 7,
+      "track": 7
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 8,
+      "track": 8
+    }
+  ],
+  "title": "NACHOLIBRE_EU",
+  "updated": "2026-12-10T20:13:25+00:00",
+  "year": 2006
+}

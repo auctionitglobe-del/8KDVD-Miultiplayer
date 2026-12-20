@@ -1,0 +1,135 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "de:00",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "MLP",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:00",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 289.1666666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1127.75,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1825.3333333333333,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2139.5833333333335,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 2972.5833333333335,
+      "title": "Chapter 6"
+    }
+  ],
+  "display_title": "Star Trek The Original Series Disc 10  Side B",
+  "durations": {
+    "HVDVD_TS/Benelux.EVO": 51.485188888888885,
+    "HVDVD_TS/Billy.EVO": 801.3666888888889,
+    "HVDVD_TS/Credits.EVO": 140.03165555555555,
+    "HVDVD_TS/Eps28.EVO": 3026.7882555555557,
+    "HVDVD_TS/Eps29.EVO": 3030.810611111111,
+    "HVDVD_TS/Online.EVO": 207.5310111111111,
+    "HVDVD_TS/STS1_ENT_INTRO_A_v2.EVO": 141.45666666666807,
+    "HVDVD_TS/Spacelift.EVO": 1207.5195222222221
+  },
+  "feature_duration": null,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/949044/star-trek",
+  "submitted": true,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "da:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "no:01",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fi:01",
+      "stream_number": 7,
+      "track": 7
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "sv:01",
+      "stream_number": 8,
+      "track": 8
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 9,
+      "track": 9
+    }
+  ],
+  "title": "STAR_TREK_EUR_D10",
+  "updated": "2026-12-11T20:43:02+00:00",
+  "year": 1966
+}

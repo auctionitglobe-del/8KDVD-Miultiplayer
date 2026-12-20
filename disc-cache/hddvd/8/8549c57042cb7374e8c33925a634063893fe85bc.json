@@ -1,0 +1,396 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "ja:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 7,
+      "track": 7
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 408.53333333333336,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 846.75,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1454.5333333333333,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 1851.25,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 2164.5833333333335,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 2539.5,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 2906.95,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 3244.0833333333335,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 3886.7,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 4165.616666666667,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 4653.0,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 5153.416666666667,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 5517.616666666667,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 6040.866666666667,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 6526.5,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 7007.533333333334,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 7435.0,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 8138.366666666667,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 8937.366666666667,
+      "title": "Chapter 20"
+    }
+  ],
+  "display_title": "American Gangster",
+  "durations": {
+    "HVDVD_TS/BLACK.EVO": 60.06261111111111,
+    "HVDVD_TS/DLS_ALTOPEN.EVO": 62.00024444444445,
+    "HVDVD_TS/DLS_CHRISTMAS.EVO": 86.784,
+    "HVDVD_TS/DLS_FBI.EVO": 69.07784444444444,
+    "HVDVD_TS/DLS_FLASH.EVO": 90.07974444444444,
+    "HVDVD_TS/DLS_FRANK.EVO": 51.70954444444445,
+    "HVDVD_TS/DLS_JOE.EVO": 39.920944444444444,
+    "HVDVD_TS/DLS_REPRIMAND.EVO": 62.84413333333333,
+    "HVDVD_TS/DLS_RICHIE.EVO": 92.54793333333333,
+    "HVDVD_TS/D_DANISH.EVO": 10.045544444444445,
+    "HVDVD_TS/D_DUTCH.EVO": 10.019411111111111,
+    "HVDVD_TS/D_ENGLISH.EVO": 10.041733333333333,
+    "HVDVD_TS/D_FINNISH.EVO": 10.045,
+    "HVDVD_TS/D_FRENCH.EVO": 10.026488888888888,
+    "HVDVD_TS/D_GERMAN.EVO": 9.979666666666667,
+    "HVDVD_TS/D_ITALIAN.EVO": 10.018866666666666,
+    "HVDVD_TS/D_JAPANESE.EVO": 10.01451111111111,
+    "HVDVD_TS/D_KOREAN.EVO": 10.028666666666666,
+    "HVDVD_TS/D_MANDARIN.EVO": 10.025944444444445,
+    "HVDVD_TS/D_NORWEGIAN.EVO": 10.04881111111111,
+    "HVDVD_TS/D_PORTUGUESE.EVO": 10.0499,
+    "HVDVD_TS/D_SPANISH.EVO": 10.022677777777778,
+    "HVDVD_TS/D_SWEDISH.EVO": 10.042277777777779,
+    "HVDVD_TS/FEATURE_1.EVO": 9409.456733333333,
+    "HVDVD_TS/UNCOVERING.EVO": 288.1412888888889,
+    "HVDVD_TS/UNI_DUTBREIN.EVO": 24.766066666666667,
+    "HVDVD_TS/UNI_FRBREIN.EVO": 24.766066666666667,
+    "HVDVD_TS/W_AUSTRAILIAN.EVO": 10.032477777777778,
+    "HVDVD_TS/W_DANISH.EVO": 10.060244444444445,
+    "HVDVD_TS/W_ENGLISH.EVO": 10.053166666666666,
+    "HVDVD_TS/W_ENGLISH_POST.EVO": 10.029211111111112
+  },
+  "feature_duration": 28558.932444444443,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/11036/american-gangster",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ja:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:01",
+      "stream_number": 7,
+      "track": 7
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ko:01",
+      "stream_number": 8,
+      "track": 8
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "sv:01",
+      "stream_number": 9,
+      "track": 9
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "da:01",
+      "stream_number": 10,
+      "track": 10
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fi:01",
+      "stream_number": 11,
+      "track": 11
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "no:01",
+      "stream_number": 12,
+      "track": 12
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "pt:01",
+      "stream_number": 13,
+      "track": 13
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "zh:01",
+      "stream_number": 14,
+      "track": 14
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ja:01",
+      "stream_number": 15,
+      "track": 15
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 16,
+      "track": 16
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 17,
+      "track": 17
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 18,
+      "track": 18
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 19,
+      "track": 19
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 20,
+      "track": 20
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ja:01",
+      "stream_number": 21,
+      "track": 21
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 22,
+      "track": 22
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 23,
+      "track": 23
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 24,
+      "track": 24
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 25,
+      "track": 25
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 26,
+      "track": 26
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ja:03",
+      "stream_number": 27,
+      "track": 27
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:03",
+      "stream_number": 28,
+      "track": 28
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:03",
+      "stream_number": 29,
+      "track": 29
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:03",
+      "stream_number": 30,
+      "track": 30
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:03",
+      "stream_number": 31,
+      "track": 31
+    }
+  ],
+  "title": "AMERICAN_GANGSTER_G41",
+  "updated": "2026-12-10T10:43:40+00:00",
+  "year": 2007
+}

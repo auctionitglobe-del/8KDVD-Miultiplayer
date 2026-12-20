@@ -1,0 +1,176 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 176.7,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 619.6166666666667,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 906.6166666666667,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 1598.8666666666666,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1797.4166666666667,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 2080.7833333333333,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 2286.2,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 2693.7,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 3323.1666666666665,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 3516.9166666666665,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 3702.0333333333333,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 4160.95,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 4317.7,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 4519.166666666667,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 4839.333333333333,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 5394.416666666667,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 5692.616666666667,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 5879.583333333333,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 5992.0,
+      "title": "Chapter 20"
+    }
+  ],
+  "display_title": "Fast And Furious",
+  "durations": {
+    "HVDVD_TS/ACTION.EVO": 113.6424,
+    "HVDVD_TS/ATTEMPT.EVO": 1174.0306888888888,
+    "HVDVD_TS/BS1.EVO": 106.99433333333333,
+    "HVDVD_TS/BS10.EVO": 43.31232222222222,
+    "HVDVD_TS/BS11.EVO": 27.41268888888889,
+    "HVDVD_TS/BS12.EVO": 44.536522222222224,
+    "HVDVD_TS/BS13.EVO": 32.9017,
+    "HVDVD_TS/BS14.EVO": 37.566177777777774,
+    "HVDVD_TS/BS15.EVO": 162.3705111111111,
+    "HVDVD_TS/BS16.EVO": 110.3189111111111,
+    "HVDVD_TS/BS17.EVO": 171.00022222222222,
+    "HVDVD_TS/BS3.EVO": 131.48822222222222,
+    "HVDVD_TS/BS4.EVO": 85.96424444444445,
+    "HVDVD_TS/BS6.EVO": 25.496277777777777,
+    "HVDVD_TS/BS8.EVO": 128.92846666666668,
+    "HVDVD_TS/BS9.EVO": 46.7005,
+    "HVDVD_TS/Caddillac.EVO": 260.1802,
+    "HVDVD_TS/Click.EVO": 238.70927777777777,
+    "HVDVD_TS/Crash.EVO": 43.3802,
+    "HVDVD_TS/Deleted.EVO": 391.1242,
+    "HVDVD_TS/Deleted1.EVO": 46.9962,
+    "HVDVD_TS/Deleted3.EVO": 26.836211111111112,
+    "HVDVD_TS/Deleted4.EVO": 82.04701111111112,
+    "HVDVD_TS/Deleted6.EVO": 131.12026666666668,
+    "HVDVD_TS/Deleted8.EVO": 34.338611111111106,
+    "HVDVD_TS/FEATURE_1.EVO": 6416.163488888889,
+    "HVDVD_TS/JaRule.EVO": 248.28865555555555,
+    "HVDVD_TS/Multiple.EVO": 200.6922
+  },
+  "feature_duration": 6416.901433333333,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/11210/the-fast-and-the-furious",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "title": "FAST_AND_FURIOUS",
+  "updated": "2026-12-11T12:26:43+00:00",
+  "year": 2001
+}

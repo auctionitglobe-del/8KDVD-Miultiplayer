@@ -1,0 +1,189 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 1217.0,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1486.45,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1909.2833333333333,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2058.366666666667,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 2235.0333333333333,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 2623.2,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 2703.2833333333333,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 2931.1666666666665,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 3098.8333333333335,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 3456.95,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 3679.866666666667,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 3822.1666666666665,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 4113.166666666667,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 4270.083333333333,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 4512.783333333334,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 4660.866666666667,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 5073.5,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 5375.916666666667,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 5495.333333333333,
+      "title": "Chapter 20"
+    },
+    {
+      "seconds": 5557.0,
+      "title": "Chapter 21"
+    },
+    {
+      "seconds": 5988.616666666667,
+      "title": "Chapter 22"
+    },
+    {
+      "seconds": 6071.45,
+      "title": "Chapter 23"
+    },
+    {
+      "seconds": 6209.45,
+      "title": "Chapter 24"
+    }
+  ],
+  "display_title": "Monty Pythons The Meaning Of Life",
+  "durations": {
+    "HVDVD_TS/CREDITS.EVO": 35.0695,
+    "HVDVD_TS/DS_CHEESE.EVO": 62.73244444444445,
+    "HVDVD_TS/DS_CREOSOTE.EVO": 90.2278,
+    "HVDVD_TS/DS_EXPERT.EVO": 48.39326666666667,
+    "HVDVD_TS/DS_GASTON.EVO": 296.60946666666666,
+    "HVDVD_TS/DS_HENDYS.EVO": 298.2855666666667,
+    "HVDVD_TS/DS_LUTHER.EVO": 234.17993333333334,
+    "HVDVD_TS/DS_RANDY.EVO": 74.7233,
+    "HVDVD_TS/EDUCATION.EVO": 361.34793333333334,
+    "HVDVD_TS/FEATURE_1.EVO": 6427.739888888889,
+    "HVDVD_TS/FISH.EVO": 189.15593333333334,
+    "HVDVD_TS/FISH_THINK.EVO": 966.5075666666667,
+    "HVDVD_TS/MEANING.EVO": 2942.2738777777777,
+    "HVDVD_TS/REMASTER.EVO": 502.1458333333333,
+    "HVDVD_TS/SONG_DANCE.EVO": 29109.923766666667,
+    "HVDVD_TS/SPOT_1.EVO": 162.62793333333335,
+    "HVDVD_TS/SPOT_2_1.EVO": 64.56466666666667,
+    "HVDVD_TS/SPOT_3.EVO": 124.93391111111112,
+    "HVDVD_TS/SPOT_4.EVO": 59.1997,
+    "HVDVD_TS/SPOT_5.EVO": 139.95563333333334,
+    "HVDVD_TS/SPOT_6.EVO": 147.09442222222222,
+    "HVDVD_TS/UNFILM.EVO": 92.67593333333333,
+    "HVDVD_TS/UNSUNG_1.EVO": 184.17156666666668,
+    "HVDVD_TS/UNSUNG_2.EVO": 169.29957777777778,
+    "HVDVD_TS/UNSUNG_3.EVO": 194.14002222222223
+  },
+  "feature_duration": 6427.739888888889,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/42123/monty-pythons-the-meaning-of-life",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:03",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "title": "MONTY_PYTHONS_THE_MEANING_OF_LIF",
+  "updated": "2026-12-10T19:15:23+00:00",
+  "year": 1983
+}

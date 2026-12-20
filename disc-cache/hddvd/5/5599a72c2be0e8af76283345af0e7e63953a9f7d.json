@@ -1,0 +1,256 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "MLP",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 6,
+      "track": 6
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 168.0,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 403.0,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 632.6666666666666,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 860.6666666666666,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1078.8333333333333,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 1230.1666666666667,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 1470.0,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 1641.0,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 1780.5,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 2060.0,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 2253.8333333333335,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 2476.1666666666665,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 2807.1666666666665,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 3026.3333333333335,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 3210.6666666666665,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 3480.0,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 3681.5,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 3868.6666666666665,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 4153.5,
+      "title": "Chapter 20"
+    },
+    {
+      "seconds": 4340.0,
+      "title": "Chapter 21"
+    },
+    {
+      "seconds": 4561.666666666667,
+      "title": "Chapter 22"
+    },
+    {
+      "seconds": 4705.833333333333,
+      "title": "Chapter 23"
+    },
+    {
+      "seconds": 4951.833333333333,
+      "title": "Chapter 24"
+    },
+    {
+      "seconds": 5145.666666666667,
+      "title": "Chapter 25"
+    },
+    {
+      "seconds": 5386.666666666667,
+      "title": "Chapter 26"
+    },
+    {
+      "seconds": 5640.333333333333,
+      "title": "Chapter 27"
+    },
+    {
+      "seconds": 5822.166666666667,
+      "title": "Chapter 28"
+    },
+    {
+      "seconds": 5993.166666666667,
+      "title": "Chapter 29"
+    },
+    {
+      "seconds": 6171.5,
+      "title": "Chapter 30"
+    },
+    {
+      "seconds": 6297.333333333333,
+      "title": "Chapter 31"
+    },
+    {
+      "seconds": 6501.5,
+      "title": "Chapter 32"
+    },
+    {
+      "seconds": 6682.833333333333,
+      "title": "Chapter 33"
+    },
+    {
+      "seconds": 6826.0,
+      "title": "Chapter 34"
+    }
+  ],
+  "display_title": "Constantine",
+  "durations": {
+    "HVDVD_TS/CONSTANTINENCC4FE1_HD.EVO": 48042.95022222222,
+    "HVDVD_TS/CONSTANTINENCE4FE2_HD.EVO": 71859.56515555555,
+    "HVDVD_TS/CONSTANTINENCHAN4FE1_HD.EVO": 60127.22965555556,
+    "HVDVD_TS/CONSTANTINENDC4FE1_HD.EVO": 71912.34604444444,
+    "HVDVD_TS/CONSTANTINENDF4FE1_HD.EVO": 73374.81924444444,
+    "HVDVD_TS/CONSTANTINENDSAC4LE1_HD.EVO": 47806.1766,
+    "HVDVD_TS/CONSTANTINENDSBC4LE1_HD.EVO": 65715.43855555555,
+    "HVDVD_TS/CONSTANTINENDSBP4LE1_HD.EVO": 71621.04038888888,
+    "HVDVD_TS/CONSTANTINENDSCB4LE1_HD.EVO": 71657.70607777778,
+    "HVDVD_TS/CONSTANTINENDSCP4LE1_HD.EVO": 65720.90384444444,
+    "HVDVD_TS/CONSTANTINENDSDE4LE1_HD.EVO": 65724.52586666666,
+    "HVDVD_TS/CONSTANTINENDSDP4LE1_HD.EVO": 71648.0206,
+    "HVDVD_TS/CONSTANTINENDSDT4LE1_HD.EVO": 83602.62532222223,
+    "HVDVD_TS/CONSTANTINENDSHA4LE1_HD.EVO": 71614.82036666667,
+    "HVDVD_TS/CONSTANTINENDSLC4LE1_HD.EVO": 47823.5526,
+    "HVDVD_TS/CONSTANTINENDSOV4LE1_HD.EVO": 83615.50644444444,
+    "HVDVD_TS/CONSTANTINENDSSV4LE1_HD.EVO": 65657.02547777777,
+    "HVDVD_TS/CONSTANTINENDSTC4LE1_HD.EVO": 65714.67837777777,
+    "HVDVD_TS/CONSTANTINENHR4FE1_HD.EVO": 72084.79053333333,
+    "HVDVD_TS/CONSTANTINENHS4FE1_HD.EVO": 719.7473333333334,
+    "HVDVD_TS/CONSTANTINENJC4FE1_HD.EVO": 943.9714333333334,
+    "HVDVD_TS/CONSTANTINENMV4LE1_HD.EVO": 256.26127777777776,
+    "HVDVD_TS/CONSTANTINENPP4FE1_HD.EVO": 836.8671111111111,
+    "HVDVD_TS/CONSTANTINENSS4FE1_HD.EVO": 123.13933333333334,
+    "HVDVD_TS/CONSTANTINENT16LT1_HD.EVO": 55.07727777777778,
+    "HVDVD_TS/CONSTANTINENT26LT1_HD.EVO": 142.43727777777778,
+    "HVDVD_TS/CONSTANTINENUA4FE1_HD.EVO": 347.3634333333333,
+    "HVDVD_TS/CONSTANTINENVV4FE1_HD.EVO": 576.8052777777777,
+    "HVDVD_TS/CONSTANTINENWV4FE1_HD.EVO": 78.37134444444445,
+    "HVDVD_TS/CONSTANTINENWW4FE1_HD.EVO": 198.75727777777777,
+    "HVDVD_TS/PEVOB_1.EVO": 54991.16767777778
+  },
+  "feature_duration": 64217.729877777776,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/4796/constantine",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "title": "CONSTANTINE_HDDVD",
+  "updated": "2026-12-10T11:35:45+00:00",
+  "year": 2005
+}

@@ -1,0 +1,89 @@
+{
+  "display_title": "Battlestar Galactica: Miniseries, Part 1",
+  "durations": {
+    "HVDVD_TS/MINI1_1.EVO": 2782.85,
+    "HVDVD_TS/MINI1_2.EVO": 2895.94
+  },
+  "feature_duration": 5678.7,
+  "format": "hd_dvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/948962/battlestar-galactica",
+  "payload_overrides": {
+    "BEHIND.EVO": {
+      "label": "Behind the Scenes"
+    },
+    "BLACK.EVO": {
+      "hide": true
+    },
+    "DELOGO.EVO": {
+      "hide": true
+    },
+    "DLS_MINI1.EVO": {
+      "label": "Deleted Scene 01"
+    },
+    "DLS_MINI10.EVO": {
+      "label": "Deleted Scene 10"
+    },
+    "DLS_MINI11.EVO": {
+      "label": "Deleted Scene 11"
+    },
+    "DLS_MINI12.EVO": {
+      "label": "Deleted Scene 12"
+    },
+    "DLS_MINI2.EVO": {
+      "label": "Deleted Scene 02"
+    },
+    "DLS_MINI3.EVO": {
+      "label": "Deleted Scene 03"
+    },
+    "DLS_MINI4.EVO": {
+      "label": "Deleted Scene 04"
+    },
+    "DLS_MINI5.EVO": {
+      "label": "Deleted Scene 05"
+    },
+    "DLS_MINI6.EVO": {
+      "label": "Deleted Scene 06"
+    },
+    "DLS_MINI7.EVO": {
+      "label": "Deleted Scene 07"
+    },
+    "DLS_MINI8.EVO": {
+      "label": "Deleted Scene 08"
+    },
+    "DLS_MINI9.EVO": {
+      "label": "Deleted Scene 09"
+    },
+    "INIT_BLACK.EVO": {
+      "hide": true
+    },
+    "MENUINTRO.EVO": {
+      "hide": true
+    },
+    "MENULOOP.EVO": {
+      "hide": true
+    },
+    "MINI1_1.EVO": {
+      "label": "Miniseries: Part 1"
+    },
+    "SCREENSAVER.EVO": {
+      "hide": true
+    },
+    "SCREENSAVER1.EVO": {
+      "hide": true
+    },
+    "SKETCHES.EVO": {
+      "label": "Sketches and Art"
+    },
+    "UCONTROL.EVO": {
+      "label": "U-Control"
+    },
+    "UNILOGO.EVO": {
+      "hide": true
+    }
+  },
+  "submitted": false,
+  "title": "BATTLESTARGALACTICA_D1",
+  "updated": "2026-12-09T21:46:06+00:00",
+  "year": 2003
+}

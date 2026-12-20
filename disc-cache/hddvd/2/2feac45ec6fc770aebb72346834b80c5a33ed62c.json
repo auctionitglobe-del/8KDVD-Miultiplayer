@@ -1,0 +1,39 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "hddvd_audio",
+      "forced": false,
+      "langcode": "en",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "display_title": "Dreams That Money Can Buy",
+  "durations": {
+    "HVDVD_TS/HV001T01.EVO": 4779.949666666666,
+    "HVDVD_TS/HV001T02.EVO": 3941.111666666666,
+    "HVDVD_TS/HV001T03.EVO": 3170.8421666666663,
+    "HVDVD_TS/HV001T04.EVO": 2487.1591666666664,
+    "HVDVD_TS/HV001T05.EVO": 1792.4651666666664,
+    "HVDVD_TS/HV001T06.EVO": 1041.7151666666664,
+    "HVDVD_TS/HV001T07.EVO": 310.48466666666627,
+    "HVDVD_TS/HV002T01.EVO": null
+  },
+  "feature_duration": 4779.949666666666,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/369850/dreams-that-money-can-buy",
+  "submitted": true,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "dvd_subtitle",
+      "forced": false,
+      "langcode": "",
+      "stream_number": 7,
+      "track": 1
+    }
+  ],
+  "title": "DREAMS_THAT_MONEY_CAN_BUY_HDDVD",
+  "updated": "2026-12-09T20:00:17+00:00",
+  "year": 1947
+}

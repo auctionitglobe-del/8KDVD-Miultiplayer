@@ -1,0 +1,216 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "MLP",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:02",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "it:00",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 316.6666666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 622.6666666666666,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 796.0,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 1011.1666666666666,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1183.1666666666667,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 1347.0,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 1622.0,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 1754.5,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 1995.8333333333333,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 2104.6666666666665,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 2267.1666666666665,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 2443.8333333333335,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 2647.6666666666665,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 2954.3333333333335,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 3163.1666666666665,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 3330.3333333333335,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 3697.1666666666665,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 3916.8333333333335,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 4118.833333333333,
+      "title": "Chapter 20"
+    },
+    {
+      "seconds": 4358.833333333333,
+      "title": "Chapter 21"
+    },
+    {
+      "seconds": 4545.833333333333,
+      "title": "Chapter 22"
+    },
+    {
+      "seconds": 4713.666666666667,
+      "title": "Chapter 23"
+    },
+    {
+      "seconds": 4936.0,
+      "title": "Chapter 24"
+    },
+    {
+      "seconds": 5198.333333333333,
+      "title": "Chapter 25"
+    },
+    {
+      "seconds": 5346.166666666667,
+      "title": "Chapter 26"
+    },
+    {
+      "seconds": 5633.583333333333,
+      "title": "Chapter 27"
+    },
+    {
+      "seconds": 5928.666666666667,
+      "title": "Chapter 28"
+    },
+    {
+      "seconds": 6200.0,
+      "title": "Chapter 29"
+    },
+    {
+      "seconds": 6537.0,
+      "title": "Chapter 30"
+    }
+  ],
+  "display_title": "300",
+  "durations": {
+    "HVDVD_TS/T300CHARACTERSN4E1_HD.EVO": 187.1691111111111,
+    "HVDVD_TS/T300CULTURE4E2_HD.EVO": 133.10142222222223,
+    "HVDVD_TS/T300DELETED6FE1VC1_HD.EVO": 203.808,
+    "HVDVD_TS/T300FACT6FE1VC1_HD.EVO": null,
+    "HVDVD_TS/T300GAMEITAVC1_HD.EVO": 1409.7136666666665,
+    "HVDVD_TS/T300GERARDN4E2_HD.EVO": 246.72098888888888,
+    "HVDVD_TS/T300GLIMPSEN4E1_HD.EVO": 205.93264444444443,
+    "HVDVD_TS/T300IMAGESN4LE1_HD.EVO": null,
+    "HVDVD_TS/T300LENAN4E1_HD.EVO": 105.64464444444444,
+    "HVDVD_TS/T300MAKINGN4E2_HD.EVO": null,
+    "HVDVD_TS/T300MILLER6FE1VC1_HD.EVO": null,
+    "HVDVD_TS/T300NOVELN4E1_HD.EVO": 226.3054111111111,
+    "HVDVD_TS/T300PREPARING6FE1VC1_HD.EVO": 403.18173333333334,
+    "HVDVD_TS/T300PRODDESN4E1_HD.EVO": 231.21264444444444,
+    "HVDVD_TS/T300RODRIGON4E2_HD.EVO": 148.65264444444443,
+    "HVDVD_TS/T300SCENEN4E1_HD.EVO": 196.833,
+    "HVDVD_TS/T300SPARTANS6FE1VC1_HD.EVO": 272.81373333333335,
+    "HVDVD_TS/T300STUNTN4E1_HD.EVO": 249.45264444444445,
+    "HVDVD_TS/T300TRAININGN4E2_HD.EVO": 152.6409888888889,
+    "HVDVD_TS/T300WARDROBEN4E1_HD.EVO": 219.42526666666666,
+    "HVDVD_TS/T300_HD_Game.EVO": 1103.8910555555556,
+    "HVDVD_TS/feature_300INT6LF1VC1_HD.EVO": 3661.5571666666656
+  },
+  "feature_duration": 27522.48658888889,
+  "format": "hddvd",
+  "gen": 2,
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:00",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "title": "300_HD_DVD",
+  "updated": "2026-12-10T00:39:08+00:00",
+  "year": null
+}

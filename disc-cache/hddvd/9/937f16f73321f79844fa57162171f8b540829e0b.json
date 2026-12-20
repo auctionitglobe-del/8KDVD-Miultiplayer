@@ -1,0 +1,109 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "MLP",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 341.4166666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 854.95,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1786.0,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2616.5,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 3178.1666666666665,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 3536.95,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 4671.95,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 5239.066666666667,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 5578.433333333333,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 6111.066666666667,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 7377.85,
+      "title": "Chapter 12"
+    }
+  ],
+  "display_title": "Battlestar Galactice Season 1 Disc 3",
+  "durations": {
+    "HVDVD_TS/DS_EP2.EVO": 498.57165555555554,
+    "HVDVD_TS/DS_EP4.EVO": 167.67054444444443,
+    "HVDVD_TS/EP2_WATER.EVO": 2619.1105555555555,
+    "HVDVD_TS/EP3_BASTILLE.EVO": 2625.2076333333334,
+    "HVDVD_TS/EP4_ACT.EVO": 2616.2281444444443,
+    "HVDVD_TS/INTRO_MAIN.EVO": 65.60184444444444,
+    "HVDVD_TS/MAIN_LOOP.EVO": 59.17121111111111
+  },
+  "feature_duration": 2625.2076333333334,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/948962/battlestar-galactica",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "BATTLESTAR_S1_D3",
+  "updated": "2026-12-09T23:09:31+00:00",
+  "year": 2003
+}

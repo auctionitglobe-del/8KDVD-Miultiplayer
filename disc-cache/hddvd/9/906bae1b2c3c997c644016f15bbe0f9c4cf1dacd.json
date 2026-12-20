@@ -1,0 +1,231 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "ja:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 6,
+      "track": 6
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 465.2,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 845.1666666666666,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1144.95,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 1915.1166666666666,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 2591.25,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 3180.8333333333335,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 3704.0,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 4814.166666666667,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 6101.45,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 6469.866666666667,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 7091.833333333333,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 7836.416666666667,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 8994.833333333334,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 10847.283333333333,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 11399.083333333334,
+      "title": "Chapter 16"
+    }
+  ],
+  "display_title": "Spartacus",
+  "durations": {
+    "HVDVD_TS/FEATURE_1.EVO": 11805.243888888888
+  },
+  "feature_duration": 53583.2403,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/3958/spartacus",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ja:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:01",
+      "stream_number": 7,
+      "track": 7
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "kr:01",
+      "stream_number": 8,
+      "track": 8
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "pt:01",
+      "stream_number": 9,
+      "track": 9
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "zh:01",
+      "stream_number": 10,
+      "track": 10
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "ja:03",
+      "stream_number": 11,
+      "track": 11
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:03",
+      "stream_number": 12,
+      "track": 12
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "it:03",
+      "stream_number": 13,
+      "track": 13
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:03",
+      "stream_number": 14,
+      "track": 14
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:03",
+      "stream_number": 15,
+      "track": 15
+    }
+  ],
+  "title": "SPARTACUS_G41",
+  "updated": "2026-12-10T18:01:29+00:00",
+  "year": 2007
+}

@@ -1,0 +1,99 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 2
+    },
+    {
+      "codec": "MLP",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 534.5833333333334,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1131.9166666666667,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1647.75,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2138.0,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 2649.6666666666665,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 3454.95,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 3926.116666666667,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 4420.2,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 4982.2,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 5307.666666666667,
+      "title": "Chapter 11"
+    }
+  ],
+  "display_title": "BattleStar Galactica Season 1 Disc 2",
+  "durations": {
+    "HVDVD_TS/NIGHT2_1.EVO": 5370.833633333334
+  },
+  "feature_duration": 5370.833633333334,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/948962/battlestar-galactica",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "BATTLESTARGALACTICADISC2",
+  "updated": "2026-12-09T22:53:45+00:00",
+  "year": 2003
+}

@@ -1,0 +1,134 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "de:00",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "MLP",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:00",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 240.2,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 725.75,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1472.5833333333333,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2316.0833333333335,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 2976.95,
+      "title": "Chapter 6"
+    }
+  ],
+  "display_title": "Star Trek The Original Series Disc 2  Side B",
+  "durations": {
+    "HVDVD_TS/Benelux.EVO": 51.485188888888885,
+    "HVDVD_TS/CBS.EVO": 34.91032222222222,
+    "HVDVD_TS/CBS_DE.EVO": 34.91032222222222,
+    "HVDVD_TS/CBS_FR.EVO": 34.91032222222222,
+    "HVDVD_TS/Eps04.EVO": 3032.3143666666665,
+    "HVDVD_TS/Eps05.EVO": 3032.2038444444443,
+    "HVDVD_TS/Eps07.EVO": 3034.237888888889
+  },
+  "feature_duration": 3034.237888888889,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/949044/star-trek",
+  "submitted": true,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "da:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "no:01",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fi:01",
+      "stream_number": 7,
+      "track": 7
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "sv:01",
+      "stream_number": 8,
+      "track": 8
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 9,
+      "track": 9
+    }
+  ],
+  "title": "STAR_TREK_EUR_D2",
+  "updated": "2026-12-11T19:58:13+00:00",
+  "year": 1966
+}

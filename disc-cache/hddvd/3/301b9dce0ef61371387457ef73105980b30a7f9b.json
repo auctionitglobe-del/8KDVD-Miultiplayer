@@ -1,0 +1,122 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 391.1166666666667,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1231.3666666666666,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 2104.7833333333333,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2609.0333333333333,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 3037.7833333333333,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 4225.366666666667,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 4911.983333333334,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 5215.966666666666,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 5607.133333333333,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 6705.583333333333,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 7433.633333333333,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 7822.2,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 8311.45,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 9185.866666666667,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 10029.65,
+      "title": "Chapter 16"
+    }
+  ],
+  "display_title": "Heroes Seaon 1 Disc 3",
+  "durations": {
+    "HVDVD_TS/E10.EVO": 2610.2353444444443,
+    "HVDVD_TS/E10_DLS1_DEAD.EVO": 102.87112222222223,
+    "HVDVD_TS/E10_DLS2_BIZ.EVO": 49.03044444444444,
+    "HVDVD_TS/E7.EVO": 2611.595622222222,
+    "HVDVD_TS/E7_DLS1_VOICES.EVO": 41.60134444444444,
+    "HVDVD_TS/E7_DLS2_TOUGH.EVO": 54.11257777777778,
+    "HVDVD_TS/E7_DLS3_NATHAN.EVO": 147.35863333333333,
+    "HVDVD_TS/E7_DLS4_YOU.EVO": 54.08936666666666,
+    "HVDVD_TS/E7_DLS5_STAKE.EVO": 35.56737777777778,
+    "HVDVD_TS/E7_DLS6_CLAIRE.EVO": 128.4515888888889,
+    "HVDVD_TS/E7_DLS7_GUN.EVO": 46.84272222222222,
+    "HVDVD_TS/E7_DLS8_LYLE.EVO": 68.87872222222222,
+    "HVDVD_TS/E8.EVO": 2609.5941555555555,
+    "HVDVD_TS/E8_DLS1_APPEAR.EVO": 73.23602222222222,
+    "HVDVD_TS/E8_DLS2_EDEN.EVO": 46.66921111111111,
+    "HVDVD_TS/E8_DLS3_REM.EVO": 53.71783333333333,
+    "HVDVD_TS/E9.EVO": 2608.8913444444443,
+    "HVDVD_TS/E9_DLS1_BATTLE.EVO": 59.879155555555556
+  },
+  "feature_duration": 2611.595622222222,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": null,
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "HEROESS1D3",
+  "updated": "2026-12-10T14:04:51+00:00",
+  "year": 2006
+}

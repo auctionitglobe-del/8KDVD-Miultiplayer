@@ -1,0 +1,140 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "MLP",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 303.5,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1062.5833333333333,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 1660.2,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 1921.0833333333333,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 2194.6666666666665,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 2724.1666666666665,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 3035.9166666666665,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 3517.3333333333335,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 3810.866666666667,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 4300.283333333334,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 4643.916666666667,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 5082.283333333334,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 5623.45,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 6317.283333333334,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 6745.833333333333,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 7053.916666666667,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 7404.283333333334,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 8033.666666666667,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 8339.283333333333,
+      "title": "Chapter 20"
+    }
+  ],
+  "display_title": "Carlitos Way",
+  "durations": {
+    "HVDVD_TS/CARLITOS_WAY.EVO": 326.9812,
+    "HVDVD_TS/DELETED_SCENES.EVO": 495.7812,
+    "HVDVD_TS/FEATURETTE.EVO": 313.8185888888889,
+    "HVDVD_TS/FEATURE_1.EVO": 8648.500088888888,
+    "HVDVD_TS/MAKING_OF.EVO": 2076.3871555555556,
+    "HVDVD_TS/THEATRICAL_TRAILER.EVO": 161.0279
+  },
+  "feature_duration": 8648.500088888888,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/21188/carlitos-way",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "CARLITOS_WAY",
+  "updated": "2026-12-10T11:28:03+00:00",
+  "year": 1993
+}

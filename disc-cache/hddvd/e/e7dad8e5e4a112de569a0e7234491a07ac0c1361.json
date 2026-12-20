@@ -1,0 +1,115 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 380.78333333333336,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1517.3333333333333,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 2285.116666666667,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 2610.866666666667,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 3011.95,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 4077.483333333333,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 4929.2,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 5215.466666666666,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 5493.416666666667,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 6473.633333333333,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 7541.966666666666,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 7823.966666666666,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 8264.3,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 9532.083333333334,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 10225.333333333334,
+      "title": "Chapter 16"
+    }
+  ],
+  "display_title": "Heroes Season 1 Disc 2",
+  "durations": {
+    "HVDVD_TS/DLS_E3_1_HIRO.EVO": 104.41095555555556,
+    "HVDVD_TS/DLS_E3_2_NIKI.EVO": 153.22197777777777,
+    "HVDVD_TS/DLS_E4_1_YOU.EVO": 52.509433333333334,
+    "HVDVD_TS/DLS_E4_2_MICAH.EVO": 39.6901,
+    "HVDVD_TS/DLS_E5_1_CLAIRE.EVO": 36.50646666666667,
+    "HVDVD_TS/DLS_E5_2_STRANGER.EVO": 55.953633333333336,
+    "HVDVD_TS/DLS_E5_3_BRODY.EVO": 61.71715555555556,
+    "HVDVD_TS/E3.EVO": 2613.5299,
+    "HVDVD_TS/E4.EVO": 2607.259888888889,
+    "HVDVD_TS/E5.EVO": 2611.161633333333,
+    "HVDVD_TS/E6.EVO": 2613.817611111111
+  },
+  "feature_duration": 2613.817611111111,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": null,
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    }
+  ],
+  "title": "HEROESS1D2",
+  "updated": "2026-12-10T13:04:39+00:00",
+  "year": 2006
+}

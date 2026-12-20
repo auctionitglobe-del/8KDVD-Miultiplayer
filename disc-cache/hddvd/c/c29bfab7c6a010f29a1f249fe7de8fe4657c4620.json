@@ -1,0 +1,181 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "es:02",
+      "stream_number": 3,
+      "track": 3
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 192.66666666666666,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 390.5,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 553.5,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 706.0,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1010.0,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 1400.0,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 1729.5,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 2009.5,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 2292.5,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 2437.8333333333335,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 2612.5,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 2902.5,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 3165.8333333333335,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 3317.5,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 3483.8333333333335,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 3708.6666666666665,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 4012.0,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 4223.5,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 4351.833333333333,
+      "title": "Chapter 20"
+    },
+    {
+      "seconds": 4590.0,
+      "title": "Chapter 21"
+    },
+    {
+      "seconds": 4836.666666666667,
+      "title": "Chapter 22"
+    },
+    {
+      "seconds": 5042.5,
+      "title": "Chapter 23"
+    },
+    {
+      "seconds": 5290.333333333333,
+      "title": "Chapter 24"
+    },
+    {
+      "seconds": 5505.833333333333,
+      "title": "Chapter 25"
+    },
+    {
+      "seconds": 5715.5,
+      "title": "Chapter 26"
+    },
+    {
+      "seconds": 5871.166666666667,
+      "title": "Chapter 27"
+    },
+    {
+      "seconds": 6096.5,
+      "title": "Chapter 28"
+    }
+  ],
+  "display_title": "Firewall Hd",
+  "durations": {
+    "HVDVD_TS/PEVOB.EVO": 6315.4021111111115
+  },
+  "feature_duration": 6292.131744444445,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/6706/firewall",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:00",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:02",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:03",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "title": "FIREWALL_HD",
+  "updated": "2026-12-11T11:41:57+00:00",
+  "year": 2006
+}

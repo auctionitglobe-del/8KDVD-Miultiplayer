@@ -1,0 +1,249 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "DTS-HD",
+      "forced": false,
+      "langcode": "en:03",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "nl:01",
+      "stream_number": 5,
+      "track": 5
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 165.66666666666666,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 306.0,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 670.6166666666667,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 883.2833333333333,
+      "title": "Chapter 5"
+    },
+    {
+      "seconds": 1087.0,
+      "title": "Chapter 6"
+    },
+    {
+      "seconds": 1247.3333333333333,
+      "title": "Chapter 7"
+    },
+    {
+      "seconds": 1388.45,
+      "title": "Chapter 8"
+    },
+    {
+      "seconds": 1882.3666666666666,
+      "title": "Chapter 9"
+    },
+    {
+      "seconds": 2760.2,
+      "title": "Chapter 10"
+    },
+    {
+      "seconds": 2946.0333333333333,
+      "title": "Chapter 11"
+    },
+    {
+      "seconds": 3225.4166666666665,
+      "title": "Chapter 12"
+    },
+    {
+      "seconds": 3327.7833333333333,
+      "title": "Chapter 13"
+    },
+    {
+      "seconds": 3442.366666666667,
+      "title": "Chapter 14"
+    },
+    {
+      "seconds": 3718.366666666667,
+      "title": "Chapter 15"
+    },
+    {
+      "seconds": 4049.4166666666665,
+      "title": "Chapter 16"
+    },
+    {
+      "seconds": 4321.033333333334,
+      "title": "Chapter 17"
+    },
+    {
+      "seconds": 4509.916666666667,
+      "title": "Chapter 18"
+    },
+    {
+      "seconds": 4769.033333333334,
+      "title": "Chapter 19"
+    },
+    {
+      "seconds": 5005.916666666667,
+      "title": "Chapter 20"
+    },
+    {
+      "seconds": 5198.5,
+      "title": "Chapter 21"
+    },
+    {
+      "seconds": 5557.783333333334,
+      "title": "Chapter 22"
+    },
+    {
+      "seconds": 5789.583333333333,
+      "title": "Chapter 23"
+    },
+    {
+      "seconds": 6027.0,
+      "title": "Chapter 24"
+    },
+    {
+      "seconds": 6424.833333333333,
+      "title": "Chapter 25"
+    },
+    {
+      "seconds": 6683.616666666667,
+      "title": "Chapter 26"
+    },
+    {
+      "seconds": 7034.416666666667,
+      "title": "Chapter 27"
+    },
+    {
+      "seconds": 7286.166666666667,
+      "title": "Chapter 28"
+    }
+  ],
+  "display_title": "Black Rain",
+  "durations": {
+    "HVDVD_TS/FEATURE_1.EVO": 7518.043888888889,
+    "HVDVD_TS/MAKING1.EVO": 2278.2083000000002,
+    "HVDVD_TS/MAKING2.EVO": 556.9634111111111,
+    "HVDVD_TS/POSTPROD.EVO": 747.012,
+    "HVDVD_TS/SCRIPTCAST.EVO": 1224.0181777777777,
+    "HVDVD_TS/TRAILERNEW.EVO": 144.51227777777777
+  },
+  "feature_duration": 7518.043888888889,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/23640/black-rain",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 4,
+      "track": 4
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "nl:01",
+      "stream_number": 5,
+      "track": 5
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:01",
+      "stream_number": 6,
+      "track": 6
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 7,
+      "track": 7
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 8,
+      "track": 8
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "de:09",
+      "stream_number": 9,
+      "track": 9
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:09",
+      "stream_number": 10,
+      "track": 10
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:09",
+      "stream_number": 11,
+      "track": 11
+    }
+  ],
+  "title": "BLACK_RAIN_EU",
+  "updated": "2026-12-11T18:03:46+00:00",
+  "year": 1989
+}

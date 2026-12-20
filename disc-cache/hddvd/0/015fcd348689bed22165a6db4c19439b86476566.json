@@ -1,0 +1,81 @@
+{
+  "audio_stream_metadata": [
+    {
+      "codec": "DD+",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    }
+  ],
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "Chapter 1"
+    },
+    {
+      "seconds": 584.4,
+      "title": "Chapter 2"
+    },
+    {
+      "seconds": 1626.3333333333333,
+      "title": "Chapter 3"
+    },
+    {
+      "seconds": 2920.0,
+      "title": "Chapter 4"
+    },
+    {
+      "seconds": 3501.4,
+      "title": "Chapter 5"
+    }
+  ],
+  "display_title": "Face off disc 2",
+  "durations": {
+    "HVDVD_TS/LD1.EVO": 584.9579,
+    "HVDVD_TS/LD2.EVO": 1042.9452888888889,
+    "HVDVD_TS/LD3.EVO": 1294.9341555555557,
+    "HVDVD_TS/LD4.EVO": 581.9800777777778,
+    "HVDVD_TS/LD5.EVO": 356.87787777777777,
+    "HVDVD_TS/REALLIFE.EVO": 1589.7886222222223,
+    "HVDVD_TS/TRAILER.EVO": 128.14436666666666
+  },
+  "feature_duration": 1294.9341555555557,
+  "format": "hddvd",
+  "gen": 2,
+  "movie_url": "https://movies.snipesearch.co.uk/titles/9607/faceoff",
+  "submitted": false,
+  "subtitle_stream_metadata": [
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:01",
+      "stream_number": 1,
+      "track": 1
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "en:05",
+      "stream_number": 2,
+      "track": 2
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "fr:01",
+      "stream_number": 3,
+      "track": 3
+    },
+    {
+      "codec": "8bitRLC",
+      "forced": false,
+      "langcode": "es:01",
+      "stream_number": 4,
+      "track": 4
+    }
+  ],
+  "title": "FACEOFFDISC2",
+  "updated": "2026-12-11T11:57:56+00:00",
+  "year": 1997
+}
